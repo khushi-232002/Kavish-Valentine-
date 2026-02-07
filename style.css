@@ -1,0 +1,94 @@
+body {
+  background: linear-gradient(to bottom, #ffd6e8, #ffeaf4);
+  font-family: "Comic Sans MS", cursive;
+  text-align: center;
+  height: 100vh;
+  margin: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.75);
+  padding: 50px;
+  border-radius: 25px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.15);
+}
+
+h1 {
+  font-size: 2.3rem;
+  color: #d1006c;
+}
+
+button {
+  padding: 15px 35px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  margin: 20px;
+}
+
+#yesBtn {
+  background: hotpink;
+  color: white;
+}
+
+#noBtn {
+  background: purple;
+  color: white;
+  position: absolute;
+}
+
+/* FINAL PAGE */
+.final-page {
+  height: 100vh;
+  background: linear-gradient(to bottom, #ffb6d5, #ffe6f2);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.final-page h1 {
+  font-size: 3rem;
+  color: #d1006c;
+}
+
+.final-page h2 {
+  font-size: 2rem;
+  margin-top: 10px;
+}
+
+.final-page h3 {
+  font-size: 2.2rem;
+  margin-top: 20px;
+  color: purple;
+}
+
+.small-text {
+  font-size: 1.2rem;
+  margin-top: 15px;
+  color: #444;
+}
+
+/* 💋 KISS ANIMATION */
+.kiss {
+  position: fixed;
+  animation: fall 4s linear;
+  pointer-events: none;
+}
+
+@keyframes fall {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(100vh) rotate(360deg);
+    opacity: 0;
+  }
+}
